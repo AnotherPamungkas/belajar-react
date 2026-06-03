@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+.hero-section {
+  display: flex; 
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card {
+  border: 1px solid #ddd;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.tersedia {
+  color: green;
+}
+
+.habis {
+  color: red;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+}
